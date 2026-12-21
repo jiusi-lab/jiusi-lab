@@ -13,6 +13,7 @@ I have 4+ years of software testing and quality engineering experience in cybers
 
 | Repository | Positioning | Highlights |
 | :--- | :--- | :--- |
+| **[tianshu-pilot](https://github.com/jiusi-lab/tianshu-pilot)** | Cross-OS desktop & Web MCP server, locked-screen night-shift & anti-false-green QA engine | Zero external SDK · Stdio + HTTP Bearer MCP · 0.006 ms instant cmds · In-RAM password mask |
 | **[agent-skill-eval-kit](https://github.com/jiusi-lab/agent-skill-eval-kit)** | Agent Skill static security auditor & 5-gate evaluation rubric (`SKILL.md` Auditor & 5-Gate Rubric) | Zero-dependency Python CLI · Bilingual (EN/ZH) · P0/P1 security gates · CI-driven |
 | **[git-diff-test-scope](https://github.com/jiusi-lab/git-diff-test-scope)** | Offline Git diff impact analyzer & `P0/P1/P2` regression scope planner | Spring / FastAPI / Flask / Express / NestJS routes & DB tables · Blind-spot reminders |
 | **[har-to-jmx-lite](https://github.com/jiusi-lab/har-to-jmx-lite)** | Browser HAR capture to redacted API docs & JMeter 5.6 `.jmx` test plans | Auto noise filtering · Credential redaction & parameterization · 417 mitigation · XML/leak checks |
@@ -56,6 +57,7 @@ I have 4+ years of software testing and quality engineering experience in cybers
 
 | 项目 / Repository | 定位 | 特点 |
 | :--- | :--- | :--- |
+| **[tianshu-pilot](https://github.com/jiusi-lab/tianshu-pilot)** | 跨端桌面/Web 零依赖 MCP、锁屏夜航与防假绿 UI 自动化引擎 | Stdio + HTTP Bearer MCP · 0.006 ms 瞬时命令 · 内存级密码涂黑 · 离线时间轴战报 |
 | **[agent-skill-eval-kit](https://github.com/jiusi-lab/agent-skill-eval-kit)** | Agent Skill 静态安全自检与五项评测口径 (`SKILL.md` Auditor & 5-Gate Rubric) | 零依赖 Python CLI · 中英双语 · P0/P1 安全门禁 · CI 驱动 |
 | **[har-to-jmx-lite](https://github.com/jiusi-lab/har-to-jmx-lite)** | 浏览器 HAR 抓包转脱敏接口文档与 JMeter 5.6 `.jmx` 测试计划 | 自动降噪 · 凭据脱敏与参数化 · 417 规避 · XML/防泄露校验 |
 | **[git-diff-test-scope](https://github.com/jiusi-lab/git-diff-test-scope)** | 离线 Git Diff 精准影响面分析与 P0/P1/P2 回归范围规划器 | Spring / FastAPI / Flask / Express / NestJS 路由 & 库表提取 · 盲区提醒 |
